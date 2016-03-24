@@ -68,6 +68,7 @@ When your application is ready to show the ad, call showAd with the ad’s paren
 
 ### Optional Steps:
 **Delegate Callbacks**
+
 If your application would like to be notified of ad status, loading, start or completion, you can implement the TremorVideoAd delegate. For example:
 ```
     @interface TremorVideoSampleViewController : UIViewController <TremorVideoAdDelegate>
@@ -85,9 +86,11 @@ Then, implement the optional callbacks method.
         NSLog(@"Tremor Ad did not load. Try again."); 
       }
     }
+
     - (void)adStart {
       NSLog(@"Tremor Ad Started");
     }
+
     - (void)adComplete:(BOOL)success responseCode:(NSInteger)responseCode { 
       if (success) {
         NSLog(@"Tremor Ad shown successfully"); }
