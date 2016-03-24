@@ -35,11 +35,6 @@ Initialize Tremor Video with your unique app ID. We recommend calling this in yo
 ``` 
     [TremorVideoAd initWithAppID:@"test"];
 ```
-Pass in targeting and other optional information.
-```
-    TremorVideoSettings *settings = [TremorVideoAd getSettings]; 
-    settings.userGender = GENDER_MALE;
-```
 
 ### Step 5: Set your delegate
 Set your delegate to be notified of ad events any time after calling `initWithAppID`. For more information, see “Delegate Callbacks” below.
@@ -69,4 +64,44 @@ Implement the `TremorVideoAdDelegate’s` adReady callback to be notified when a
 When your application is ready to show the ad, call showAd with the ad’s parent View Controller. 
 ```
     [TremorVideoAd showAd:self];
+```
+
+### Optional Steps:
+**Delegate Callbacks**
+If your application would like to be notified of ad status, loading, start or completion, you can implement the TremorVideoAd delegate. For example:
+```
+    @interface TremorVideoSampleViewController : UIViewController <TremorVideoAdDelegate>
+```
+Set the delegate:
+```
+    [TremorVideoAd setDelegate:self];
+```
+Then, implement the optional callbacks method.
+```
+    - (void)adReady:(BOOL)success { 
+      if (success){
+        NSLog(@"Tremor Ad is ready"); 
+      } else {
+        NSLog(@"Tremor Ad did not load. Try again."); 
+      }
+    }
+    - (void)adStart {
+      NSLog(@"Tremor Ad Started");
+    }
+    - (void)adComplete:(BOOL)success responseCode:(NSInteger)responseCode { 
+      if (success) {
+        NSLog(@"Tremor Ad shown successfully"); }
+      else {
+        if (responseCode == kTremorResponseCodeNoAd) {
+          NSLog(@"Tremor Ad failed to show: No Ads available"); }
+        else {
+          NSLog(@"Tremor Ad failed to show: Error occurred");
+        } 
+      }
+    }
+```
+**Pass in targeting and other optional information**
+```
+    TremorVideoSettings *settings = [TremorVideoAd getSettings]; 
+    settings.userGender = GENDER_MALE;
 ```
