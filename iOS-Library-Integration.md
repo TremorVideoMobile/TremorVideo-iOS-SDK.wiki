@@ -46,3 +46,27 @@ Set your delegate to be notified of ad events any time after calling `initWithAp
 ```
     [TremorVideoAd setDelegate:YourTremorVideoAdDelegate];
 ```
+
+### Step 6: Fetching the ad
+Fetch a video ad by calling
+```
+    [TremorVideoAd loadAd];
+```
+
+### Step 7: Check if an Ad is ready to be shown
+Implement the `TremorVideoAdDelegate’s` adReady callback to be notified when an ad succeeded in loading. Additionally, you can call `[TremorVideoAd isAdReady]` to check if an ad is ready to be shown.
+```
+    - (void)adReady:(BOOL)success { 
+      if (success){
+        NSLog(@"Tremor Ad is ready"); 
+      } else {
+        NSLog(@"Tremor Ad did not load. Try again."); 
+      }
+   }
+```
+
+Step 8: Show the ad
+When your application is ready to show the ad, call showAd with the ad’s parent View Controller. 
+```
+    [TremorVideoAd showAd:self];
+```
