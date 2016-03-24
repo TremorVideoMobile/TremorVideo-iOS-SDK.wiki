@@ -65,7 +65,7 @@ Implement the `TremorVideoAdDelegate’s` adReady callback to be notified when a
    }
 ```
 
-Step 8: Show the ad
+### Step 8: Show the ad
 When your application is ready to show the ad, call showAd with the ad’s parent View Controller. 
 ```
     [TremorVideoAd showAd:self];
