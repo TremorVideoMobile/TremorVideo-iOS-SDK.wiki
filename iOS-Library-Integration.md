@@ -40,3 +40,9 @@ Pass in targeting and other optional information.
     TremorVideoSettings *settings = [TremorVideoAd getSettings]; 
     settings.userGender = GENDER_MALE;
 ```
+
+### Step 5: Set your delegate
+Set your delegate to be notified of ad events any time after calling `initWithAppID`. For more information, see “Delegate Callbacks” below.
+```
+    [TremorVideoAd setDelegate:YourTremorVideoAdDelegate];
+```
