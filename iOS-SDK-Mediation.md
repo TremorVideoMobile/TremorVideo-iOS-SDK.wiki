@@ -10,4 +10,8 @@ Please visit [Google iOS Mediation Network](https://developers.google.com/mobile
 Please go through [Google DFP Mediation Setup on iOS](https://developers.google.com/mobile-ads-sdk/docs/dfp/ios/mediation#integrate) and [Tremor iOS SDK Integration](https://github.com/TremorVideoMobile/TremorVideo-iOS-SDK) for details on how integrate Tremor SDK through Google DFP/AdMob mediation.
 
 ### Fyber
+Please visit [Fyber iOS Mediation](http://developer.fyber.com/content/current/ios/rewarded-video/adding-networks/) or [contact Tremor publisher team](mailto: PublisherManagement@Tremorvideo.com) to get the latest FreeWheel iOS Renderer (Adapter) and Tremor iOS SDK.
+
+Please go through [Fyber's Tremor iOS Mediation Guide](http://developer.fyber.com/content/current/ios/rewarded-video/adding-networks/tremor/) and [Tremor iOS SDK Integration](https://github.com/TremorVideoMobile/TremorVideo-iOS-SDK) for details on how integrate Tremor SDK through Google DFP/AdMob mediation.
+
 ### Mopub (as custom network)
