@@ -17,4 +17,4 @@ Please go through [Fyber's Tremor iOS Mediation Guide](http://developer.fyber.co
 ### Mopub (as custom native network)
 Please [contact Tremor publisher team](mailto: PublisherManagement@Tremorvideo.com) to get the latest Mopub iOS Adapter and Tremor iOS SDK.
 
-You need to set up Tremor as [Mopub Custom Native Network](https://dev.twitter.com/mopub/ui-setup/network-setup-custom-native). Please go through [Mopub iOS mediation](https://dev.twitter.com/mopub/network-mediation/custom-unsupported-android) and  [Tremor Android SDK Integration](https://github.com/TremorVideoMobile/TremorVideo-Android-SDK) for details on how integrate Tremor SDK using Mopub mediation.
+You need to set up Tremor as [Mopub Custom Native Network](https://dev.twitter.com/mopub/ui-setup/network-setup-custom-native). Please go through [Mopub iOS mediation](https://dev.twitter.com/mopub/network-mediation/custom-unsupported-ios) and  [Tremor iOS SDK Integration](https://github.com/TremorVideoMobile/TremorVideo-iOS-SDK) for details on how integrate Tremor SDK using Mopub mediation.
