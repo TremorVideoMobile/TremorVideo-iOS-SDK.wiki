@@ -10,7 +10,7 @@ Replace the TremorVideo folder in your existing project with the TremorVideo fra
 
 - Remove the call ```[TremorVideoAd start];```
 - Every time you want to show an ad:
-  - Fetchanadbycalling ```[TremorVideoAdloadAd]```;
+  - Fetch an ad by calling ```[TremorVideoAdloadAd]```;
   - Call```[TremorVideoAdshowAd];``` to show a video ad
 
 Because there is an expiration time for each ad, we recommend you call showAd shortly after the ad is ready. Implement ```TremorVideoAdDelegate```’s adReady callback to be notified when an ad is ready.
