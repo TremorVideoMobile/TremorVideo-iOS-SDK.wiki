@@ -10,7 +10,7 @@ Replace the TremorVideo folder in your existing project with the TremorVideo fra
 
 - Remove the call ```[TremorVideoAd start];```
 - Every time you want to show an ad:
-  - Fetch an ad by calling ```[TremorVideoAd.loadAd]```;
-  - Call```[TremorVideoAd.showAd];``` to show a video ad
+  - Fetch an ad by calling ```[TremorVideoAd loadAd]```;
+  - Call```[TremorVideoAd showAd];``` to show a video ad
 
 From SDK v3.10, the application should call ```loadAd``` to make an ad request, then ```showAd``` to display and ad. After an ad is displayed, another ```loadAd``` needs to be called in order to show the next ad. Because there is an expiration time for each ad, we recommend you call showAd shortly after the ad is ready. Implement ```TremorVideoAdDelegate```’s adReady callback to be notified when an ad is ready.
