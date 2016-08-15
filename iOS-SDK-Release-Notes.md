@@ -1,3 +1,7 @@
+## Version 3.13.0 (September, 2016)
+- iOS SDK 3.13.0 is iOS 10 compatible. All the features are fully tested in iOS 10.
+- Bug fixes.
+
 ## Version 3.12.1 (May 16th, 2016)(Current Version)
 - Fix the value of a parameter in ad request. 
 
