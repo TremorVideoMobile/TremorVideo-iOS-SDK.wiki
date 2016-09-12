@@ -1,4 +1,4 @@
-## Version 3.13.0 (September, 2016)
+## Version 3.13.0 (September 12, 2016)
 - iOS SDK 3.13.0 is iOS 10 compatible. All the features are fully tested in iOS 10.
 - URLs created within the sdk are now HTTPS. (However, not all partner URLs have been converted yet.)
 - Bug fixes.
