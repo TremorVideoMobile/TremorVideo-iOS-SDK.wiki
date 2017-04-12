@@ -6,7 +6,7 @@ iOS SDK 3.14.0 now supports viewability measurements in coordination with Double
 - URLs created within the sdk are now HTTPS. (However, not all partner URLs have been converted yet.)
 - Bug fixes.
 
-## Version 3.12.1 (May 16th, 2016)(Current Version)
+## Version 3.12.1 (May 16th, 2016)
 - Fix the value of a parameter in ad request. 
 
 ## Version 3.12.0 (March 21st, 2016)
