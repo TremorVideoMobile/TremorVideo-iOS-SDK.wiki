@@ -1,4 +1,4 @@
-## Version 3.14.0 (Coming Soon)
+## Version 3.14.0 (April 12, 2017)
 iOS SDK 3.14.0 now supports viewability measurements in coordination with Double Verify and Integral Ad Services
 
 ## Version 3.13.0 (September 12, 2016)
