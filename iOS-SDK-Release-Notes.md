@@ -1,5 +1,9 @@
+## Version 3.15.0 (November 1, 2017)
+Vpaid 2.0 is now supported
+
 ## Version 3.14.1 (July 12, 2017)
 Video 360 ads are now supported. IAS now allows for additional viewability measurements.
+
 ## Version 3.14.0 (April 12, 2017)
 iOS SDK 3.14.0 now supports viewability measurements in coordination with Double Verify and Integral Ad Services
 
